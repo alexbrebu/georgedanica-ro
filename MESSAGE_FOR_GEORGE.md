@@ -20,10 +20,30 @@ Am finalizat cu succes dezvoltarea și lansarea site-ului dvs. web dedicat cerce
 
 ## 📚 **Publicațiile DVS. pe Zenodo:**
 
+### **✨ IMPORTANT: Cont de autor Zenodo creat!**
+
+Am creat un **cont oficial de autor pe Zenodo** pentru dvs., iar toate cărțile sunt acum **publicate oficial** sub numele dvs.!
+
+**Contul DVS. de autor Zenodo:**
+- 👤 Numele de autor: **George Dănică**
+- 🔗 ORCID ID: **0009-0001-4627-9372**
+- 📚 Toate cele 20 de cărți sunt publicate oficial
+- 🌍 Accesibile global, cu DOI unic pentru fiecare
+
 ### **Comunitatea Mathematical Decryption:**
 🔗 https://zenodo.org/communities/mathematical-decryption
 
-**Toate cele 20 de publicații sunt listate pe site, inclusiv:**
+### **🎓 Ce înseamnă acest lucru pentru dvs.:**
+- ✅ **Publicare oficială:** Toate cărțile au DOI permanent (Digital Object Identifier)
+- ✅ **Citare academică:** Fiecare carte poate fi citată în lucrări științifice
+- ✅ **Arhivare permanentă:** CERN garantează păstrarea permanentă
+- ✅ **Vizibilitate globală:** Indexate în motoare de căutare academice
+- ✅ **Open Access:** Gratuite și accesibile oricui din lume
+- ✅ **Licență CC-BY-4.0:** Permite redistribuirea cu atribuire
+- ✅ **ORCID integrat:** Link direct către profilul dvs. academic
+- ✅ **Statistici vizualizări/descărcări:** Puteți vedea impactul cărților
+
+**Toate cele 20 de publicații oficiale sunt listate pe site, inclusiv:**
 - Sferele Universului, Volumul 1
 - Astronomia Ante-Terestră
 - Universul Trigonometric
