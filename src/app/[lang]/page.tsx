@@ -445,7 +445,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                 </div>
                 <div>
                   <div className="text-sm text-gray-400">{dict.support.bankName}</div>
-                  <div className="text-white">{site.banking.bank}</div>
+                  <div className="text-white">{site.banking.bankName}</div>
                 </div>
                 <div>
                   <div className="text-sm text-gray-400">{dict.support.currency}</div>
